@@ -24,7 +24,7 @@ As a User, I want to be able to play a card that has an immediately has an effec
 - Pressing the key of a card after it is selected will immediately play it.
 - The card's effect will be applied to the world as stated in its description.
 
-#### View Controls
+### See Controls
 
 The user can see what possible controls their are at any given moment
 
